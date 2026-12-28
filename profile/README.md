@@ -11,6 +11,3 @@ files quickly, turning documents into data it can use, and handing it the parts 
 | Project | What it does for an agent | State |
 |---|---|---|
 | [**fast-pdf-extractor**](https://github.com/astranthic/fast-pdf-extractor) | Gets the text out of PDFs, very fast. For Python, Node.js and Rust, with no dependencies | Ready to try |
-
-**How we work:** in the open, with measured results and the limits written down next to them. Give the tools to your agents and tell us
-what breaks.
