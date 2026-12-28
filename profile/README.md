@@ -3,17 +3,16 @@
   <img src="https://raw.githubusercontent.com/astranthic/.github/main/profile/logo.png" alt="Astranthic" height="64">
 </picture>
 
-### We build open tools that read research papers
+### We build tools that help AI agents work and do research
 
-A paper is made for human eyes. Software that wants to use it has to get the words out of the PDF, work out what is a title, a
-section or a reference, and then find the few sentences that matter. That is slow, and it gets expensive when a language model has to
-read every page. We are building a tool for each of those steps.
+An agent is only as good as what it can read and how much of it it has to read. We build the tools around it: getting the text out of
+files quickly, turning documents into data it can use, and handing it the parts that answer its question instead of everything.
 
-| Project | What it does | State |
+| Project | What it does for an agent | State |
 |---|---|---|
 | [**fast-pdf-extractor**](https://github.com/astranthic/fast-pdf-extractor) | Gets the text out of PDFs, very fast. For Python, Node.js and Rust, with no dependencies | Ready to try |
-| [**romaparse**](https://github.com/astranthic/romaparse) | Turns a paper into title, authors, sections and references | In development |
-| [**romaskim**](https://github.com/astranthic/romaskim) | Finds the sentences of a paper that answer your questions, so a model reads less | Experimental |
+| [**romaskim**](https://github.com/astranthic/romaskim) | Picks the sentences that answer its questions, so it reads less. Made for research papers so far | Experimental |
+| [**romaparse**](https://github.com/astranthic/romaparse) | Turns a journal article into title, authors, sections and references | In development |
 
-**How we work:** in the open, with measured results and the limits written down next to them. Try the tools on your own papers and
-tell us what breaks.
+**How we work:** in the open, with measured results and the limits written down next to them. Give the tools to your agents and tell us
+what breaks.
